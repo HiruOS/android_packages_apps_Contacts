@@ -14,7 +14,7 @@
      limitations under the License.
 -->
 
-<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+<manifest xmlns:tools="http://schemas.android.com/tools" xmlns:android="http://schemas.android.com/apk/res/android"
           package="com.android.contacts"
           android:versionCode="10734"
           android:versionName="1.7.34">
@@ -67,12 +67,12 @@
     <application
         android:name="com.android.contacts.ContactsApplication"
         android:hardwareAccelerated="true"
-        android:icon="@mipmap/ic_launcher"
+        android:icon="@mipmap/hiru_ic_launcher"
         android:label="@string/applicationLabel"
         android:appCategory="social"
         android:supportsRtl="true"
         android:taskAffinity="android.task.contacts"
-        android:usesCleartextTraffic="false">
+        android:usesCleartextTraffic="false" tools:replace="android:icon">
         <!-- The main Contacts activity with the contact list, favorites, and groups. -->
         <activity
             android:name=".activities.PeopleActivity"
